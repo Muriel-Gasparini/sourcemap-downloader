@@ -1,0 +1,13 @@
+{
+    "version": 3,
+    "file": "script.js",
+    "sourceRoot": "",
+    "sources": [
+        "script.ts"
+    ],
+    "names": [],
+    "mappings": "AAAA,OAAO,CAAC,GAAG,CAAC,aAAa,CAAC,CAAC",
+    "sourcesContent": [
+        "console.log('Hello World');"
+    ]
+}
